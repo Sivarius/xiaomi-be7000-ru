@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Local build/output artifacts
+*.tar.gz
+*.lmo.tmp
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
